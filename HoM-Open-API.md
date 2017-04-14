@@ -1,8 +1,8 @@
 # ****HoM Open API (Health On Mobile - Open API)**** #
 This is that Web-based Health related Data management Platform.
 
-Sensor manager which provides functions to manage multiple real-time health related sensory data
-Risk analyzer which provides functions to integrate multiple data and analyze risks from real-time and non real-time data
+1. Sensor manager which provides functions to manage multiple real-time health related sensory data.
+2. Risk analyzer which provides functions to integrate multiple data and analyze risks from real-time and non real-time data.
 
 ## Progress ##
 ## Collect Data ##
