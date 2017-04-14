@@ -22,3 +22,18 @@ Risk analyzer which provides functions to integrate multiple data and analyze ri
       e.g. Demographics, medical history, medication and allergies etc
    * Upload PHR(Personal Health Record) with Web Input form
    * Develop XML data parser to store data in DB
+## Sensor Manager ##
+   * Main Function
+     - Control data collection interval
+     - Sensor data processing
+     - Send data to server
+## Database Desing
+   * Electronic Medical Record(EMR)
+   * Patient – Doctor relationship
+   * Personal Health Record(PHR)
+   * Demographics
+## Risk Analysis ##
+   * Risk analysis from collected each data
+     - Visualization of each feature
+     - Monitoring rapid change
+     - Reference standard table
